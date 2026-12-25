@@ -1,0 +1,47 @@
+1
+00:00:00,700 --> 00:00:11,580
+Meet Universal Retail POS. One calm, beautiful system for retail and wholesale. Watch billing, stock, and accounting work together, in one place.
+
+2
+00:00:12,980 --> 00:00:23,700
+It starts on your own PC. That PC becomes your server. Sign up as Admin, save your Recovery Key, and control everything from the Admin Panel.
+
+3
+00:00:25,100 --> 00:00:35,980
+Add employees with designation, branch, and permissions. Cashiers only bill and see their own history. There is no Admin option in the Billing Panel.
+
+4
+00:00:37,380 --> 00:00:47,140
+Add any product with full details. Create your own category, brand, and unit. Leave the barcode blank, and one is generated automatically, ready to print.
+
+5
+00:00:48,540 --> 00:01:00,220
+Billing is keyboard-fast. Type, choose with arrow keys, press Enter. Quantity grows, price adjusts, Cash is ready, received turns green, change appears. Done.
+
+6
+00:01:01,620 --> 00:01:13,340
+For wholesale, set dealer prices and credit limits. Sell in bulk, take partial payment, and the remaining due stays clear in the ledger, with challan and invoice history.
+
+7
+00:01:14,740 --> 00:01:26,900
+Accounting is always clear. Sales, profit, and cash. Shop expenses, personal cha-nasta, monthly rent and bills, loan remaining, month summary, and Excel export.
+
+8
+00:01:28,300 --> 00:01:38,260
+Every record stays. Search any invoice number. Cancelled bills and returns are kept, never silently erased, so your history always tells the truth.
+
+9
+00:01:39,660 --> 00:01:50,740
+Every morning, alerts warn you. Low stock, expiry coming, fast products to reorder, slow products to clear. Calculated locally on your computer. No AI.
+
+10
+00:01:52,140 --> 00:02:01,980
+Power cut? Your unfinished bill and entry are autosaved. Restart, and you return exactly where you left. Nothing you entered is lost.
+
+11
+00:02:03,380 --> 00:02:11,300
+Use it on your phone on the same Wi-Fi. Future cloud lives in Settings, off by default, until you choose to turn it on.
+
+12
+00:02:12,700 --> 00:02:24,940
+Private by design. No AI, no tracking, open source, and optimized for low-end PCs. Universal Retail POS. Your shop. Your data. Your control.

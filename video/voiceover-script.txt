@@ -1,0 +1,17 @@
+Meet Universal Retail POS. One calm, beautiful system for retail and wholesale. Billing, stock, and accounting, all in one place.
+
+Install it on your own PC. That PC becomes your server. Sign up as Admin, save your Recovery Key, and create your team with clear responsibilities.
+
+Add any product with full details. Create your own categories, brands, and units. No barcode? The system generates one automatically.
+
+Billing is keyboard-fast. Search, use the arrow keys, and press Enter. Cash is ready by default. Amount, received, change, done.
+
+For wholesale, set dealer prices, credit limits, and due ledgers. Take partial payment, print the challan, and every invoice stays in history.
+
+Receipts clearly show the total, paid amount, and change back. Accounting shows sales, profit, expenses, loans, and cash, every day and every month.
+
+Smart alerts warn you before stock runs low, products expire, or slow items pile up. Calculated locally, with no AI and no tracking.
+
+Your data stays on your computer. Offline first, cloud off by default, open source, and optimized for low-end PCs.
+
+Universal Retail POS. Simple to bill. Clear to account. Private by design. Your shop, your data, your control.
